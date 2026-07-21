@@ -114,6 +114,6 @@ StudentPerformancePrediction/
 
 ## 👨‍💻 Developed By
 
-Your Name
+Soumya Ranjan Behera
 
 Data Science & AI Internship Project
